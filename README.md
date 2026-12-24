@@ -97,6 +97,4 @@ To ensure code reliability, unit tests can be written for data processing and mo
 ## Contributors
 ### Abdullah Kamal
 - abdullah202kamal@gmail.com
-- t-abdullahkamal@zewailcity.edu.eg
-- abdullahkamal@aucegypt.edu
 - Zewail City / AUC
